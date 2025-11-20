@@ -24,7 +24,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
         {children}
 
         <div className='text-balance text-center text-xs text-muted-foreground'>
-          Ao clicar você em continuar, você estará aceitando os nossos <span className='hover:text-primary hover:underline'>Termos de serviço</span>
+          Ao fazer login, você estará automaticamente aceitando os nossos <span className='hover:text-primary hover:underline'>Termos de serviço</span>
           {" "}
           e <span className='hover:text-primary hover:underline'>Políticas de Privacidade</span>.
         </div>
